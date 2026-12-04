@@ -65,4 +65,4 @@ Visit: `http://localhost:5173`
 
 ---
 
-## 💻 Developed with Love by (Rtr. Fuzail Aqdas Khan)[https://www.linkedin.com/in/fuzail-a-khan]
+## 💻 Developed with Love by [Rtr. Fuzail Aqdas Khan](https://www.linkedin.com/in/fuzail-a-khan)
