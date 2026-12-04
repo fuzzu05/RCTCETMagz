@@ -18,7 +18,7 @@ const MAGAZINE_CONFIG = {
   sponsoringRotary: "Rotary Club of Mumbai Borivali East (Club ID: 215309)",
   initiative: "MERAKI — Infinite by Soul",
   coverImage: "assets/covers/cover_valerie.jpg",
-  heyzineUrl: "https://heyzine.com/flip-book/33f2b2b6b6.html",
+  heyzineUrl: "https://heyzine.com/flip-book/967f67b35b.html",
 
   // Core metrics from actual publication
   metrics: [
@@ -172,7 +172,7 @@ const MAGAZINE_CONFIG = {
 /**
  * Returns deep link to exact page inside the Heyzine flipbook
  * Offset: +3 (Since Cover = Page 1, Index = Page 3, Magazine Page 1 = Flipbook Page 4)
- * e.g., Magazine Page 1 -> https://heyzine.com/flip-book/33f2b2b6b6.html#page/4
+ * e.g., Magazine Page 1 -> https://heyzine.com/flip-book/967f67b35b.html#page/4
  */
 const HEYZINE_PAGE_OFFSET = 3;
 
