@@ -990,11 +990,17 @@ body {
   margin-top: 2px;
 }
 
-/* 2x2 Compact Creators Grid on Open Left Page */
+/* Pyramid Creators Grid on Open Left Page */
 .spread-creators-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px 8px;
+}
+
+.spread-creator-lead {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 4px);
 }
 
 .spread-creator-mini {

@@ -119,7 +119,7 @@ const MAGAZINE_CONFIG = {
     { title: "Achievements", page: "46", pageNumber: 46 },
     { title: "Colours of the Current", page: "48", pageNumber: 48 },
     { title: "Where the Blues Unite", page: "50", pageNumber: 50 },
-    { title: "Credits & Editorial Signoff", page: "51", pageNumber: 51 }
+    { title: "Credits & Editorial Signoff", page: "51", pageNumber: 56 }
   ],
 
   // Editorial Preface Note
