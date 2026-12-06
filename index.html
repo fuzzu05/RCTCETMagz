@@ -557,7 +557,7 @@
       <div class="footer-grid">
 
         <div class="footer-about">
-          <div class="brand-logo" style="margin-bottom: 14px;">
+          <div class="brand-logo footer-easter-trigger" id="footerBrandLogo" style="margin-bottom: 14px;" title="RC TCET">
             <div class="brand-emblem" style="width: 44px; height: 44px;">
               <img src="assets/logo_rctcet.png" alt="RC TCET Official Phoenix Logo" class="brand-logo-img">
             </div>
@@ -610,6 +610,21 @@
       </div>
     </div>
   </footer>
+
+  <!-- Developer Easter Egg Dialog -->
+  <div class="dev-egg-modal" id="devEasterEggModal" role="dialog" aria-modal="true" aria-labelledby="devEggTitle" aria-hidden="true">
+    <div class="dev-egg-backdrop" id="devEggBackdrop"></div>
+    <div class="dev-egg-card">
+      <button type="button" class="dev-egg-close" id="devEggClose" aria-label="Close developer credits">&times;</button>
+      <div class="dev-egg-crest" aria-hidden="true">✦</div>
+      <span class="dev-egg-kicker">VALERIE 7.1 • BEHIND THE CODE</span>
+      <h3 class="dev-egg-title" id="devEggTitle">Developed by<br><span>Rtr. Fuzail Aqdas Khan</span></h3>
+      <p class="dev-egg-sub">Crafted with care for the Rotaract Club of TCET</p>
+      <a href="mailto:fuzailk05@gmail.com" class="dev-egg-contact">
+        <span>fuzailk05@gmail.com</span>
+      </a>
+    </div>
+  </div>
 
   <!-- Scripts -->
   <script src="js/data.js"></script>

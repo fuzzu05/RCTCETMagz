@@ -335,13 +335,65 @@
   window.addEventListener('scroll', handleWindowScroll, { passive: true });
 
   /* ==========================================================================
-     6. Initialization
+     6. Developer Easter Egg & Console Credit
+     ========================================================================== */
+  function initDeveloperEasterEgg() {
+    console.log(
+      '%cDeveloped by Rtr. Fuzail Aqdas Khan\n%cContact: fuzailk05@gmail.com',
+      'color: #C59B4B; font-size: 14px; font-weight: bold;',
+      'color: #6B5B45; font-size: 12px;'
+    );
+
+    const footerLogo = document.getElementById('footerBrandLogo');
+    const modal = document.getElementById('devEasterEggModal');
+    const closeBtn = document.getElementById('devEggClose');
+    const backdrop = document.getElementById('devEggBackdrop');
+    if (!footerLogo || !modal) return;
+
+    let clickCount = 0;
+    let resetTimer = null;
+
+    function openEggModal() {
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+    }
+
+    function closeEggModal() {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+    }
+
+    footerLogo.addEventListener('click', () => {
+      clickCount += 1;
+      clearTimeout(resetTimer);
+      if (clickCount >= 5) {
+        clickCount = 0;
+        openEggModal();
+      } else {
+        resetTimer = setTimeout(() => {
+          clickCount = 0;
+        }, 2500);
+      }
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeEggModal);
+    if (backdrop) backdrop.addEventListener('click', closeEggModal);
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+        closeEggModal();
+      }
+    });
+  }
+
+  /* ==========================================================================
+     7. Initialization
      ========================================================================== */
   function init() {
     syncMagazineData();
     initBookPhysics();
     initScrollSpy();
     initMobileNav();
+    initDeveloperEasterEgg();
     handleWindowScroll();
   }
 
